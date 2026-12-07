@@ -1,7 +1,7 @@
 {
   "keyword": "ai model api platforms",
   "title": "AI Model API Platforms: 7 Compared for Image and Video Jobs (2026)",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "restApi",
@@ -107,11 +107,11 @@
         "manyTasksInOneRequest": null
       },
       "live": {
-        "stars": 986,
-        "lastPush": "2026-11-30T18:30:23Z",
-        "latestRelease": "isolate_proto_v0.34.7",
-        "latestReleaseDate": "2026-11-27",
-        "checkedAt": "2026-11-30"
+        "stars": 991,
+        "lastPush": "2026-12-07T19:06:06Z",
+        "latestRelease": "fal_client_v1.1.0",
+        "latestReleaseDate": "2026-12-04",
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -148,7 +148,7 @@
         "lastPush": "2025-08-26T17:18:17Z",
         "latestRelease": "1.0.7",
         "latestReleaseDate": "2025-05-27",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -182,10 +182,10 @@
       },
       "live": {
         "stars": 3,
-        "lastPush": "2026-11-25T12:12:35Z",
-        "latestRelease": "v1.10.0",
-        "latestReleaseDate": "2026-11-17",
-        "checkedAt": "2026-11-30"
+        "lastPush": "2026-12-07T16:59:47Z",
+        "latestRelease": "v2.2.0",
+        "latestReleaseDate": "2026-12-07",
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -218,11 +218,11 @@
         "manyTasksInOneRequest": null
       },
       "live": {
-        "stars": 39,
-        "lastPush": "2026-11-30T07:09:56Z",
+        "stars": 40,
+        "lastPush": "2026-12-07T07:10:24Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
